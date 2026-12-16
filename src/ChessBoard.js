@@ -1,5 +1,8 @@
 import Node from "./Node.js";
 
+/**
+ * Represents the chessboard for the knight to travail.
+ */
 export default class Chessboard{
 
     constructor() {
@@ -83,6 +86,12 @@ export default class Chessboard{
         return processPath.reverse();
     }
 
+    /**
+     * Takes start field and target field coordinates and returns the shortest path for a knight to traverse
+     * @param start the starting field. Must be an array of length 2 and within range [0, 0] and [7, 7]
+     * @param target the target field. Must be an array tof length 2 and within range [0, 0] and [7, 7]
+     * @returns {*[]} An array of arrays of length 2 representing the shortest path from start to target
+     */
     knightMoves(start, target) {
         const startNode = this.#findNode(this.board, start[0], start[1]);
         const targetNode = this.#findNode(this.board, target[0], target[1]);

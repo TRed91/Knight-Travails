@@ -4,8 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Knight Travails</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <script src="src/knighttravails.js"></script>
+    <h1>Knight Travails</h1>
+    <form action="" method="post">
+        <table>
+            <tbody>
+                <tr>
+                    <td><label for="start_x">Start</label><label for="start_y"></label></td>
+                    <td>
+                        <input type="number" name="start" id="start_x" value="0">
+                        <input type="number" name="start" id="start_y" value="0">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="target_x">Target</label><label for="target_y"></label></td>
+                    <td>
+                        <input type="number" name="start" id="target_x" value="7">
+                        <input type="number" name="start" id="target_y" value="7">
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <button>Get Path</button>
+    </form>
+    <div id="output"></div>
+    <script type="module" src="src/knighttravails.js"></script>
 </body>
 </html>

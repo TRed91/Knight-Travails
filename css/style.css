@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+input {
+    width: 50px;
+    height: 30px;
+    font-size: 20px;
+}
+
+button {
+    padding: 0.5rem 2rem;
+    border: none;
+    background-color: #4c6baf;
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #5f86da;
+}
+
+#output {
+    font-size: 20px;
+    text-align: center;
+}

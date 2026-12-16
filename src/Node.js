@@ -1,13 +1,16 @@
+/**
+ * Node represents a chess field.
+ */
 export default class Node {
     constructor(x, y, index){
         this.node = [x, y];
-        this.adjacencyList = this.getAdjList();
+        this.adjacencyList = this.#getAdjList();
         this.index = index;
         this.dist = 0
         this.par = null;
     }
 
-    getAdjList() {
+    #getAdjList() {
         const x = this.node[0];
         const y = this.node[1];
         const list = []
