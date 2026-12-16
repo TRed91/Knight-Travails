@@ -8,9 +8,9 @@ class Node {
     }
 
     getAdjList() {  
-        let x = this.node[0];
-        let y = this.node[1];
-        let list = []
+        const x = this.node[0];
+        const y = this.node[1];
+        const list = []
 
         if (x < 7 && y < 6)
             list.push([x + 1, y + 2])
@@ -40,7 +40,7 @@ class Chessboard{
     }
     
     static generateChessBoard = () => {
-        let board = []
+        const board = []
         let index = 0;
         for (let i = 0; i < 8; i++) {
             
@@ -117,11 +117,10 @@ class Chessboard{
     }
 
     knightMoves(start, target) {
-        let startNode = Chessboard.findNode(this.board, start[0], start[1]);
-        let targetNode = Chessboard.findNode(this.board, target[0], target[1]);
+        const startNode = Chessboard.findNode(this.board, start[0], start[1]);
+        const targetNode = Chessboard.findNode(this.board, target[0], target[1]);
         startNode.dist = 0;
-        let result = Chessboard.findPath(this.board, startNode, targetNode)
-        return result
+        return Chessboard.findPath(this.board, startNode, targetNode)
     }
 }
 
