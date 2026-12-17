@@ -8,21 +8,32 @@
 </head>
 <body>
     <h1>Knight Travails</h1>
+    <p>Enter a start and target position on the chess board to see</br> the shortest path a knight
+    can take to traverse the board</p>
     <form action="" method="post">
         <table>
             <tbody>
                 <tr>
+                    <td></td>
+                    <td>X</td>
+                    <td>Y</td>
+                </tr>
+                <tr>
                     <td><label for="start_x">Start</label><label for="start_y"></label></td>
                     <td>
-                        <input type="number" name="start" id="start_x" value="0">
-                        <input type="number" name="start" id="start_y" value="0">
+                        <input type="number" name="start" id="start_x" value="0" min="0" max="7">
+                    </td>
+                    <td>
+                        <input type="number" name="start" id="start_y" value="0" min="0" max="7">
                     </td>
                 </tr>
                 <tr>
                     <td><label for="target_x">Target</label><label for="target_y"></label></td>
                     <td>
-                        <input type="number" name="start" id="target_x" value="7">
-                        <input type="number" name="start" id="target_y" value="7">
+                        <input type="number" name="start" id="target_x" value="7" min="0" max="7">
+                    </td>
+                    <td>
+                        <input type="number" name="start" id="target_y" value="7" min="0" max="7">
                     </td>
                 </tr>
             </tbody>

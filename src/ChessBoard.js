@@ -24,7 +24,7 @@ export default class Chessboard{
 
     #bfs(board, source) {
         const queue = [];
-        // set each nodes parent reference to -1 and distance to infinity
+        // set each nodes parent index reference to -1 and distance to infinity
         board.forEach(node => {
             node.par = -1
             node.dist = Infinity

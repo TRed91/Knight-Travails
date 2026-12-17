@@ -9,12 +9,33 @@ body {
     justify-content: center;
     align-items: center;
     gap: 1rem;
+
+    background-color: #ffffff;
+}
+
+p {
+    text-align: center;
 }
 
 input {
     width: 50px;
     height: 30px;
     font-size: 20px;
+}
+
+form {
+    box-shadow: 0 0 2px 0 rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    padding: 0.5rem 2rem;
+    margin-bottom: 1rem;
+    background-color: #cadbf5;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+td {
+    text-align: center;
 }
 
 button {
@@ -33,6 +54,7 @@ button:hover {
 #output {
     font-size: 20px;
     text-align: center;
+    box-shadow: 0 0 20px #0f67df;
 }
 
 .row {

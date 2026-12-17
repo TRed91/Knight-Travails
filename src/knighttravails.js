@@ -15,18 +15,8 @@ formElement.addEventListener('submit', (e) => {
 
     outputElement.innerHTML = '';
     drawBoard();
-    resetCells();
     paintCells(path)
-    //outputElement.textContent = "Start " + path.join(" ➜ ") + " Target";
 })
-
-const resetCells = () => {
-    for (const row of outputElement.children) {
-        for (const cell of row.children) {
-            cell.style.backgroundColor = "white";
-        }
-    }
-}
 
 const paintCells = (path) => {
     for (let i = 0; i < path.length; i++) {
@@ -56,8 +46,15 @@ const drawBoard = () => {
             const cell = document.createElement("div");
             cell.classList.add("cell");
             cell.dataset.coord = `${i}${j}`;
+            if ((i + j) % 2 === 0) {
+                cell.style.backgroundColor = "#bbd5fa";
+            } else {
+                cell.style.backgroundColor = "#e4edff";
+            }
             rowDiv.appendChild(cell);
         }
         outputElement.appendChild(rowDiv);
     }
 }
+
+drawBoard();
